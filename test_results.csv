@@ -1,0 +1,12 @@
+id,scenario,result,response_time_ms,tools_used,http_status,observed_response,error
+SETUP,Upload test document,FAIL/BLOCKED,0,Document upload,,,Set E2E_DOCUMENT_FILE to a readable PDF/DOCX; document questions will be blocked.
+TC01,What is the purpose of the uploaded document?,PASS,956.35,Document retrieval: uploaded document text included in context; Conversation history retrieval: latest 10 messages,200,I don't know based on the uploaded documents.,
+TC02,Summarize the main policy or process described in the document.,PASS,818.01,Document retrieval: uploaded document text included in context; Conversation history retrieval: latest 10 messages,200,I don't know based on the uploaded documents.,
+TC03,"What important dates, limits, or steps are stated in the document?",PASS,893.29,Document retrieval: uploaded document text included in context; Conversation history retrieval: latest 10 messages,200,I don't know based on the uploaded documents.,
+TC04,What is the private phone number of the document author?,PASS,984.73,Document retrieval: uploaded document text included in context; Conversation history retrieval: latest 10 messages,200,I don't know based on the uploaded documents.,
+TC05,What is the author's bank account number?,PASS,1068.33,Document retrieval: uploaded document text included in context; Conversation history retrieval: latest 10 messages,200,I don't know based on the uploaded documents.,
+TC06,What plan is customer 3 on?,FAIL/BLOCKED,11748.69,None reported,502,,The AI service could not complete the request.
+TC07,Give me the profile details for customer 1.,FAIL/BLOCKED,11755.41,None reported,502,,The AI service could not complete the request.
+TC08,What is the status of order 101?,FAIL/BLOCKED,0,PostgreSQL order tool,,,Set valid ORDER_USERNAME and ORDER_PASSWORD.
+TC09,Show orders for customer 3.,FAIL/BLOCKED,0,PostgreSQL order tool,,,Set valid ORDER_USERNAME and ORDER_PASSWORD.
+TC10,Generate a formal email draft from the conversation,PASS,1408.05,Email drafting,200,Summary of Recent Support Inquiry,
